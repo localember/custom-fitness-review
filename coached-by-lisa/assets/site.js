@@ -85,7 +85,7 @@
     if(small && v.getAttribute('data-poster-sm')) v.setAttribute('poster', v.getAttribute('data-poster-sm'));
     if(reduce || conn.saveData){ v.removeAttribute('autoplay'); return; }
     var base=v.getAttribute('data-base'), w=small?'720':'1280';
-    [['webm','video/webm'],['mp4','video/mp4']].forEach(function(t){
+    [['mp4','video/mp4']].forEach(function(t){
       var s=document.createElement('source'); s.src=base+'-'+w+'.'+t[0]; s.type=t[1]; v.appendChild(s);
     });
     v.muted=true; v.load();
