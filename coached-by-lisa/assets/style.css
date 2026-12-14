@@ -109,6 +109,9 @@ section{scroll-margin-top:80px}
 .story-col .story{display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:start;border-top:1px solid var(--line);padding-top:30px}
 .story-col .story:first-child{border-top:0;padding-top:0}
 .rnote{font-size:13px;color:var(--mut);margin-top:46px}
+.stories-foot{margin-top:40px}
+.stories-more{margin:0 0 12px}
+.stories-foot .rnote{margin:0}
 /* steps */
 .steps{background:var(--bg2)}
 .step-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:56px}
