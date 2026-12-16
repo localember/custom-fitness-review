@@ -13,7 +13,7 @@
     btn.addEventListener('click',function(){ setOpen(btn.getAttribute('aria-expanded')!=='true'); });
     document.querySelectorAll('[data-nav] a').forEach(function(a){ a.addEventListener('click',function(){ setOpen(false); }); });
     document.addEventListener('keydown',function(e){ if(e.key==='Escape') setOpen(false); });
-    window.addEventListener('resize',function(){ if(window.innerWidth>960) setOpen(false); });
+    window.addEventListener('resize',function(){ if(window.innerWidth>1180) setOpen(false); });
   }
   /* Phone sticky bar: Call + Free Consultation, shown once the hero buttons scroll away. */
   var bar=document.querySelector('[data-mbar]'), anchor=document.querySelector('[data-hero-ctas]');
